@@ -1,0 +1,30 @@
+# ReviewLens AI — Python dependencies
+
+# Core NLP
+transformers>=4.35.0
+torch>=2.0.0
+sentence-transformers>=2.2.2
+spacy>=3.6.0
+nltk>=3.8.1
+
+# spaCy model (install separately: python -m spacy download en_core_web_sm)
+
+# Web framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# UI
+streamlit>=1.28.0
+plotly>=5.18.0
+pandas>=2.0.0
+requests>=2.31.0
+
+# Voice (optional — comment out if not needed)
+SpeechRecognition>=3.10.0
+pydub>=0.25.1
+
+# Audio backend for pydub (install separately if needed):
+# brew install ffmpeg         # macOS
+# sudo apt install ffmpeg     # Ubuntu/Debian
+# choco install ffmpeg        # Windows
